@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8a8a8a"/>
+      <stop offset="1" stop-color="#626262"/>
+    </linearGradient>
+    <linearGradient id="collar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d6d6d6"/>
+      <stop offset="1" stop-color="#a2a2a2"/>
+    </linearGradient>
+  </defs>
+  <!-- machine housing with a dark front lip -->
+  <rect x="6" y="30" width="104" height="92" rx="12" fill="#4a4a4a" stroke="#000" stroke-width="4"/>
+  <rect x="6" y="30" width="104" height="76" rx="12" fill="url(#body)"/>
+  <!-- chamber opening -->
+  <circle cx="54" cy="70" r="33" fill="url(#collar)" stroke="#000" stroke-width="3"/>
+  <circle cx="54" cy="70" r="22" fill="#161616" stroke="#000" stroke-width="3"/>
+  <!-- contents leaving, in vanilla's eject cyan -->
+  <polygon points="0,-92 -35,-50 -15,-50 -15,0 15,0 15,-50 35,-50" transform="translate(54 75) rotate(45)"
+           fill="#5ac3e7" stroke="#000" stroke-width="4" stroke-linejoin="miter"/>
+</svg>

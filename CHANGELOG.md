@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add original icons for the densifier's automation, density waste, species, target density, and eject commands.
+
 ## 0.2.0
 
 - Use uncapped logarithmic visual scaling that reaches 2.5× at density 25; remove the maximum visual scale setting.
