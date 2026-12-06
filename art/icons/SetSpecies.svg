@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#efe9d8"/>
+      <stop offset="1" stop-color="#cfc7b1"/>
+    </linearGradient>
+    <g id="paw">
+      <ellipse cx="0" cy="10" rx="15" ry="12"/>
+      <ellipse cx="-9" cy="15" rx="9" ry="8"/>
+      <ellipse cx="9" cy="15" rx="9" ry="8"/>
+      <ellipse cx="-8" cy="-16.5" rx="6.1" ry="8.2"/>
+      <ellipse cx="8" cy="-16.5" rx="6.1" ry="8.2"/>
+      <ellipse cx="-21.8" cy="-4" rx="5.4" ry="7.4"/>
+      <ellipse cx="21.8" cy="-4" rx="5.4" ry="7.4"/>
+    </g>
+    <polygon id="corner" points="8,8 38,8 38,19 19,19 19,38 8,38"/>
+  </defs>
+  <g fill="#00b7ef" stroke="#000" stroke-width="4" stroke-linejoin="round">
+    <use xlink:href="#corner"/>
+    <use xlink:href="#corner" transform="translate(128 0) scale(-1 1)"/>
+    <use xlink:href="#corner" transform="translate(0 128) scale(1 -1)"/>
+    <use xlink:href="#corner" transform="translate(128 128) scale(-1 -1)"/>
+  </g>
+  <use xlink:href="#paw" transform="translate(64 66) scale(1.15)" fill="#000" stroke="#000" stroke-width="7" stroke-linejoin="round"/>
+  <use xlink:href="#paw" transform="translate(64 66) scale(1.15)" fill="url(#pad)"/>
+</svg>

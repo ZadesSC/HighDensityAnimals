@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c6c6c6"/>
+      <stop offset="1" stop-color="#9a9a9a"/>
+    </linearGradient>
+    <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00b7ef"/>
+      <stop offset="1" stop-color="#0095c8"/>
+    </linearGradient>
+    <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#efe9d8"/>
+      <stop offset="1" stop-color="#cfc7b1"/>
+    </linearGradient>
+    <g id="paw">
+      <ellipse cx="0" cy="10" rx="15" ry="12"/>
+      <ellipse cx="-9" cy="15" rx="9" ry="8"/>
+      <ellipse cx="9" cy="15" rx="9" ry="8"/>
+      <ellipse cx="-8" cy="-16.5" rx="6.1" ry="8.2"/>
+      <ellipse cx="8" cy="-16.5" rx="6.1" ry="8.2"/>
+      <ellipse cx="-21.8" cy="-4" rx="5.4" ry="7.4"/>
+      <ellipse cx="21.8" cy="-4" rx="5.4" ry="7.4"/>
+    </g>
+  </defs>
+  <!-- dial: density fills the arc up to a red limit stop; the rest stays empty -->
+  <path d="M18 76V72A46 46 0 0 1 110 72V76" fill="none" stroke="#000" stroke-width="28" stroke-linejoin="round"/>
+  <path d="M18 74V72A46 46 0 0 1 110 72V74" fill="none" stroke="#2a2a2a" stroke-width="20"/>
+  <path d="M18 74V72A46 46 0 0 1 93.6 36.8" fill="none" stroke="#00b7ef" stroke-width="20"/>
+  <rect x="30" y="-7" width="36" height="14" rx="2" transform="translate(64 72) rotate(-50)" fill="#c00000" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <use xlink:href="#paw" transform="translate(64 69) scale(0.75)" fill="#000" stroke="#000" stroke-width="10.67" stroke-linejoin="round"/>
+  <use xlink:href="#paw" transform="translate(64 69) scale(0.75)" fill="url(#pad)"/>
+</svg>

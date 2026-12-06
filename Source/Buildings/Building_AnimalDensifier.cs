@@ -252,6 +252,7 @@ namespace HighDensityAnimals
             {
                 defaultLabel = "HDA_Automation".Translate(),
                 defaultDesc = "HDA_Automaticallypullinanimalsandnutritionuntilthetargetdensityisreached".Translate(),
+                icon = HighDensityAnimalsTextures.Automation,
                 isActive = () => automationEnabled,
                 toggleAction = () => automationEnabled = !automationEnabled
             };
@@ -260,6 +261,7 @@ namespace HighDensityAnimals
             {
                 defaultLabel = "HDA_PreventDensityWaste".Translate(),
                 defaultDesc = "HDA_PreventDensityWasteDescription".Translate(),
+                icon = HighDensityAnimalsTextures.PreventDensityWaste,
                 isActive = () => preventDensityWaste,
                 toggleAction = () => preventDensityWaste = !preventDensityWaste
             };
@@ -295,6 +297,7 @@ namespace HighDensityAnimals
             {
                 defaultLabel = "HDA_TargetDecrease".Translate(),
                 defaultDesc = "HDA_Decreasethetargetdensity".Translate(),
+                icon = HighDensityAnimalsTextures.TargetDecrease,
                 action = () => InterfaceChangeTargetDensity(-1)
             };
             if (ActiveCycle) targetDown.Disable("HDA_Finishorcancelthecurrentcyclefirst".Translate());
@@ -308,6 +311,7 @@ namespace HighDensityAnimals
             {
                 defaultLabel = "HDA_TargetIncrease".Translate(),
                 defaultDesc = "HDA_Increasethetargetdensity".Translate(),
+                icon = HighDensityAnimalsTextures.TargetIncrease,
                 action = () => InterfaceChangeTargetDensity(1)
             };
             if (ActiveCycle) targetUp.Disable("HDA_Finishorcancelthecurrentcyclefirst".Translate());
@@ -323,6 +327,7 @@ namespace HighDensityAnimals
                 {
                     defaultLabel = "HDA_EjectContents".Translate(),
                     defaultDesc = "HDA_Ejectloadedanimalsfromthedensifier".Translate(),
+                    icon = HighDensityAnimalsTextures.EjectContents,
                     action = EjectAll
                 };
             }
@@ -692,7 +697,7 @@ namespace HighDensityAnimals
 
         private Texture GetSpeciesCommandIcon()
         {
-            return HasSelectedSpeciesIcon() ? selectedSpecies.uiIcon : TexCommand.Install;
+            return HasSelectedSpeciesIcon() ? selectedSpecies.uiIcon : HighDensityAnimalsTextures.SetSpecies;
         }
 
         private Color GetSpeciesCommandIconColor()

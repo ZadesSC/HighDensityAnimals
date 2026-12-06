@@ -64,7 +64,7 @@ See [tests/README.md](tests/README.md) for coverage and limitations, and [record
 
 ## Release and removal
 
-Distribute `1.7` (containing `Assemblies` and `Defs`), `About`, `Languages`, `Source`, `LoadFolders.xml`, README, LICENSE and CHANGELOG. Keep build intermediates and test/audit/scratch files out of the mod package. Test the packaged copy through the same clean profiles before publishing.
+Distribute `1.7` (containing `Assemblies` and `Defs`), `About`, `Languages`, `Source`, `LoadFolders.xml`, README, LICENSE and CHANGELOG. Keep build intermediates, test/audit/scratch files, and the `art/` and `tools/` folders out of the mod package. Test the packaged copy through the same clean profiles before publishing.
 
 Push a `v*` tag to run the GitHub Actions prerelease workflow. It builds the 1.7 DLL against pinned NuGet reference assemblies, validates and archives the package, and publishes the ZIP and SHA-256 checksum as a GitHub prerelease. The same build/package step can be run locally with `python3 scripts/build_release.py --version v0.2.0-pre.1`.
 
@@ -74,4 +74,4 @@ Before disabling the mod in an existing save, eject every machine and remove/dow
 
 ## License and assets
 
-Code is licensed under MIT; see [LICENSE](LICENSE). The building graphic and command graphics are referenced from RimWorld Core and remain Ludeon assets. The original vector preview and its rendered PNG are covered by the MIT license. Game files and Harmony are not included in the distribution. English translation keys are provided; contributions can add other languages without changing numeric productivity calculations.
+Code is licensed under MIT; see [LICENSE](LICENSE). The densifier's command icons in `1.7/Textures/` are original vector artwork covered by the MIT license, along with the vector preview and its rendered PNG. Their SVG sources are in `art/icons/`; edit them and run `python3 tools/build_textures.py` (requires `pip install resvg-py`) to re-render. The building graphic, the copy/paste storage commands and the species icons come from RimWorld and remain Ludeon assets. Game files and Harmony are not included in the distribution. English translation keys are provided; contributions can add other languages without changing numeric productivity calculations.
